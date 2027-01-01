@@ -1,3 +1,5 @@
+> **Archived:** This repository is archived because it was meant for coursework or learning.
+
 # AngularCourseProject
 
 Training project for the [Angular - The Complete Guide (2022 Edition)](https://www.udemy.com/course/the-complete-guide-to-angular-2/) by Maximilian Schwarzmüller on Udemy
